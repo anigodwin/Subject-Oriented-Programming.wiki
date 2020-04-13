@@ -6,10 +6,15 @@ I will be building a house with SOP. Basically, design a house, build it and use
 We know that house shelters occupant from weather such as rain, snow, wind and cold. How does a house shelter? A house shelters with roof, walls and floor. Roof shields the weather from entering the house from the top. The walls shield the weather from entering the house from the sides and the Floor shields the weather from entering the house from the ground. The following SOPC represent these.
 
 `Roof.shields(Top)`
+
 `Walls.shields(Sides)`
+
 `Floor.shields(Ground)`
+
 In addition these follow:
+
 `Walls.sizes(Room)`
+
 `Room.uses(Space)`
 
 As you can see, we are exploring what a house is and how it does what it does. And I am using the very basic syntax of SOP to design, there is no need for any diagrams or UML to design in SOP. This is the way to design software. I mean the way to design and code any type of system. It is a general-purpose design language that can produce implementable complete design and as well as actual working code for the software application being designed. SOP can help Software consultants, engineers, developers and Architects to produce elegant software design. SOP can be used to design algorithms and data structures. Subject Oriented Programming Code (SOPC) produced by SOP are guaranteed to perform well when implemented in a programming language. This is the way to design and code high performance computer programs. In theory any design SOPC is maintainable, readable, robust, ideally error free, and most importantly will perform better than other conventional design methods in the same programming language. SOP is programming language agnostic, which means you can design with SOP and implement the code in any programming language of your choice. It goes without saying that SOPC is guaranteed to perform better than design diagrams produced by tools like Enterprise Architect/UML, etc. Observably, SOPC looks very much like OOP code in Java, so it can be coded directly into Java as well. 
