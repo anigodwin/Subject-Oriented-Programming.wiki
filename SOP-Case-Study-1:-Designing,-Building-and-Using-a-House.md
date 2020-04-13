@@ -1,5 +1,5 @@
 # Designing, Building and Using a House
-I will be building a house with SOP. Basically, design a house, build it and use the house as I explain the use of SOP. Observe that it is software that is being designed here. Let’s continue coding in SOP:
+This page demonstrates how to use SOP to design, build and use a house. The aim is to design or model software problems with SOP. The design model can be coded in any current Object Oriented Programming language, such as Java or C++. Further, this page also demonstrates how to use SOP to design algorithm. Note that some novel principles and ideas are used in the demonstration, you read the basic principles of SOP in another page they should be a bit familiar. Let’s start the house shelters occupant code that should be familiar by now:
 
 `House.shelters(Occupant)`
 
