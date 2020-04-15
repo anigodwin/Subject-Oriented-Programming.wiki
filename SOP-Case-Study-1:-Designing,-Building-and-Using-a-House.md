@@ -179,7 +179,7 @@ I know this looks like JavaScript indentation that no one likes. But it makes th
 
   `‘Basically, supports person’s torso and bottom’`
 
-The two communicates the same things only that the structures are different. This is refactoring as in test driving development (TDD). The structure of code was changed without changing the functionality of the code – the meaning of refactoring. Observe, also that person using the room, and bed does not have any functionality about the room, bed and furniture. This is a better design. Similar changes are made to bath, sitting, and dining rooms. 
+The two communicate the same things only that the structures are different. This is refactoring as in test driving development (TDD). The structure of code was changed without changing the functionality of the code – the meaning of refactoring. Observe, also that person using the room, and bed does not have any functionality about the room, bed and furniture. This is a better design. Similar changes are made to bath, sitting, and dining rooms. 
 
 `Room.accommodates(Person)`
 
@@ -288,7 +288,7 @@ Now the code for person leaving the room have been place alongside the entering 
     `updates(status{STAND}, cursor{1}, Capacity[SIT,STAND], FWD/BWD)`
 
 
-The generalization of ‘registers’ and ‘deletes’ to ‘updates’ needs a way to whether the cursor is moving backword or forward, hence the flags(FWD/BWD). This essentially means that forward move is entering, and backward move is leaving. Let’s explore what ‘updates’ really means.
+The generalization of ‘registers’ and ‘deletes’ to ‘updates’ needs a way to whether the cursor is moving backward or forward, hence the flags(FWD/BWD). This essentially means that forward move is entering, and backward move is leaving. Let’s explore what ‘updates’ really means.
 
 `Room.accommodates(Person, IN/OUT)`
 
@@ -413,4 +413,4 @@ or
   `swap(In[SIT,VACANT], Out[VACANT,STAND], Services.pos)`
 
 
-Now, this is truly elegant. It is readable and will surely perform really well. By the way the Services should be immutable.
+Now, this is truly elegant. It is readable and will surely perform really well. The Services is immutable.
