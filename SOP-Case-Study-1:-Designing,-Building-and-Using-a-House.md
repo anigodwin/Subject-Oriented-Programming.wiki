@@ -1,12 +1,12 @@
 # Abstract
-This page demonstrates how to use Subject Oriented Programming (SOP) to design, build and use a house. The aim is to design or model software problems with SOP. The design model can be coded in any current Object-Oriented Programming language, such as Java or C++. Furthermore, this page also demonstrates how to use SOP to design algorithms. Note that some novel principles and ideas are used in this paper. If you read the basic principles of SOP in the home page these principles should be a bit familiar. 
+This page demonstrates how to use Subject Oriented Design (SOD) to design, build and use a house. The aim is to design or model software problems with SOD. The design model can be coded in any current Object-Oriented Programming language, such as Java or C++. Furthermore, this page also demonstrates how to use SOD to design algorithms. Note that some novel principles and ideas are used in this paper. If you read the basic principles of SOD in the home page these principles should be a bit familiar. 
 
 # Designing, Building and Using a House
 Let’s start with the usual: "house shelters occupant" code that should be very familiar by now:
 
 `House.shelters(Occupant)`
 
-We know that house shelters occupant from weather such as rain, snow, wind and cold. How does a house shelter? A house shelters with roof, walls and floor. Roof shields the weather from entering the house from the top. The walls shield the weather from entering the house from the sides and the Floor shields the weather from entering the house from the ground. The following block of SOP Code (SOPC) represents these.
+We know that house shelters occupant from weather such as rain, snow, wind and cold. How does a house shelter? A house shelters with roof, walls and floor. Roof shields the weather from entering the house from the top. The walls shield the weather from entering the house from the sides and the Floor shields the weather from entering the house from the ground. The following block of SOD Code (SODC) represents these.
 
 `Roof.shields(Top)`
 
@@ -20,12 +20,12 @@ In addition these follow:
 
 `Room.uses(Space)`
 
-As you can see, we are exploring what a house is and how it does what it does. I am using the very basic syntax of SOP to design. There is no need for any diagrams or UML to design in SOP. SOP is the way to design software. I mean the way to design and code any type of system. It is a general-purpose design language that can produce implementable complete design and as well as actual working code for the software application being designed. SOP can help Software chief technology officers, consultants, engineers, developers and Architects to produce elegant software design. SOP can be used to design algorithms and data structures. Subject Oriented Programming Code (SOPC) produced by SOP are guaranteed to perform well when implemented in a programming language. This is the way to design and code high performance computer programs. In theory, SOPC (design) is maintainable, readable, robust, ideally error free, and most importantly will perform better than other conventional design methods in the same programming language. SOP is programming language agnostic, which means you can design with SOP and implement the code in any programming language of your choice. It goes without saying that SOPC is guaranteed to perform better than design diagrams produced by tools like Enterprise Architect/UML, etc. Observably, SOPC looks very much like OOP code in Java, so it can be coded directly into Java as well. 
+As you can see, we are exploring what a house is and how it does what it does. I am using the very basic syntax of SOD to design. There is no need for any diagrams or UML to design in SOD. SOD is the way to design software. I mean the way to design and code any type of system. It is a general-purpose design language that can produce implementable complete design and as well as actual working code for the software application being designed. SOD can help Software chief technology officers, consultants, engineers, developers and Architects to produce elegant software design. SOD can be used to design algorithms and data structures. Subject Oriented Design Code (SODC) produced by SOP are guaranteed to perform well when implemented in a programming language. This is the way to design and code high performance computer programs. In theory, SODC (design) is maintainable, readable, robust, ideally error free, and most importantly will perform better than other conventional design methods in the same programming language. SOD is programming language agnostic, which means you can design with SOD and implement the code in any programming language of your choice. It goes without saying that SODC is guaranteed to perform better than design diagrams produced by tools like Enterprise Architect/UML, etc. Observably, SODC looks very much like OOP code in Java, so it can be coded directly into Java as well. 
 
 Notice that `Walls` has two different methods in the code above. It will be resolved as later. The code above basically presents the beginning of the design process. Let’s design a house.
 
 # Designing a House
-In order to design a house in real life, a building architect is usually required. This means that Architecture or style of the house is very important for design. So, let’s start by saying Architect designs house. House consists of rooms. The result of the design is house design document. Meanwhile, the objective is a software design model of the content of house design. SOPC suffices as the software design model. So, let’s achieve just this objective. 
+In order to design a house in real life, a building architect is usually required. This means that Architecture or style of the house is very important for design. So, let’s start by saying Architect designs house. House consists of rooms. The result of the design is house design document. Meanwhile, the objective is a software design model of the content of house design. SODC suffices as the software design model. So, let’s achieve just this objective. 
 
 `Architect.designs(House): Design`
 
@@ -59,10 +59,10 @@ As shown above the house design is about styling and dimensioning of the house a
 
     `House.[Type: Bungalow/StoryHouse]`
   
-Observe that (House/Room) means House or Room as objects or arguments. The Design in the (`Architect.designs(House/Room): Design`) is the return object from the ‘designs’ method. The square brackets in (`[Interior: Modern, Exterior: Gothic]`) represents an array of variables – Interior and Exterior, and Modern and Gothic are their values respectively. (`[length, width, roomCount]`) represents an array of variables without values. Notice also that House and room are dimensioned in same Area Subject. It is allowed in SOP, helps to reduce repetition where necessary. Observe that one can add or remove from the design as required and the resulting design will still be complete for the given purpose. Note that adding or removing features does not necessarily mean more code. It means that a different but simple complete design can be achieved.
+Observe that (House/Room) means House or Room as objects or arguments. The Design in the (`Architect.designs(House/Room): Design`) is the return object from the ‘designs’ method. The square brackets in (`[Interior: Modern, Exterior: Gothic]`) represents an array of variables – Interior and Exterior, and Modern and Gothic are their values respectively. (`[length, width, roomCount]`) represents an array of variables without values. Notice also that House and room are dimensioned in same Area Subject. It is allowed in SOD, helps to reduce repetition where necessary. Observe that one can add or remove from the design as required and the resulting design will still be complete for the given purpose. Note that adding or removing features does not necessarily mean more code. It means that a different but simple complete design can be achieved.
 
 # Building A House
-In order to build a house, one needs a project that will implement the actual building of the design of the house. The project entails management of labour, resource, material procurement, etc. All of these are encapsulated in project. The SOPC from design of the house is also encapsulated in the Design. Building a house involves the actual laying of bricks to erect walls, which in turn shape rooms. and furnishing. 
+In order to build a house, one needs a project that will implement the actual building of the design of the house. The project entails management of labour, resource, material procurement, etc. All of these are encapsulated in project. The SODC from design of the house is also encapsulated in the Design. Building a house involves the actual laying of bricks to erect walls, which in turn shape rooms. and furnishing. 
 
 `Project.builds(Design): House`
 
@@ -72,7 +72,7 @@ In order to build a house, one needs a project that will implement the actual bu
 
   `Building.isFurnishedBy(Project): House`
 
-Nonetheless, this is enough to capture the essence or the purpose of the design. Notice also that I did not have to disambiguate Walls (internal and external), as the purpose of the design does not necessitate doing that just yet. The house has been built in SOP.
+Nonetheless, this is enough to capture the essence or the purpose of the design. Notice also that I did not have to disambiguate Walls (internal and external), as the purpose of the design does not necessitate doing that just yet. The house has been built in SOD.
 
 # Using the House 
 The use of the house is explored from the perspective of the occupant. The occupant interacts with the house via the rooms and furnishings. Let’s say: Occupant uses the bedroom and makes his way to use the living or sitting room. Applying idea density in the form of dividing bedroom into bed and room seems a bit strange, but will surely stay well with the read in the course of this paper.  
@@ -97,7 +97,7 @@ There is no need for division on this occasion as sitting and room are separate 
 
 `Room.fits(Sofa)`
 
-Similarly, the following SOPC should feel intuitive enough for the reader to understand.
+Similarly, the following SODC should feel intuitive enough for the reader to understand.
 
 
 `Occupant.uses(DinningRoom)`
@@ -169,7 +169,7 @@ Now, let’s explore this: (`Bed.relaxes(Person)`). When ‘Person’ relaxes in
       `‘Basically, supports person’s torso and bottom’`
 
 This demonstrate how to generalize at the lowest level of detail. It is clearly enabled by idea density. Notice that furniture is a member of bed. This is inheritance by composition – the best way to do inheritance, which is carved out of objects by common identity. In order words bed is a piece of furniture that can support person, more specifically a person’s torso and bottom. 
-I know this looks like JavaScript indentation that no one likes. But it makes things clear as long as you keep it to only three levels, which is the standard in SOP. Alternatively, the code can be aligned as follows:
+I know this looks like JavaScript indentation that no one likes. But it makes things clear as long as you keep it to only three levels, which is the standard in SOD. Alternatively, the code can be aligned as follows:
 
 `Room.accommodates(Person)`
 
@@ -233,7 +233,7 @@ Further generalization focuses on Sofa. Sofa is a type of furniture that provide
 
 This is looking like a thing of beauty. This is room generalized and so are the main pieces of furniture that define each room such as bed, sofa and chair. The two behaviours: accommodates and supports can be coded in any programming language like Java, C++, etc. This demonstrates excellent Subject or Object encapsulation. It goes without saying this code is naturally readable, understandable and maintainable. The probability of introduction of errors in the code has been reduced drastically – not eliminated yet as it also depends on the implementation of the methods. There are clearly no too many objects created in order to achieve one behaviour - one method per object. There is one level of stack trace if one wants to starting gauging performance from that angle. Normally good SOPC delivers a maximum of three levels of stack traces. This SOPC is undoubtedly reusable and composable.
 
-The true power of SOP is in designing behaviours: algorithms. Let’s consider designing the methods in SOP, having ensured that each Subject (Room and Surface) has exactly one behaviour. In every room Person can enter and as well leave the room. Let’s capture this by IN/OUT flag. Since we are working on sitting room let’s say person enters the room to sit. If the seats are occupied, person stands. Therefore, person in the room can either be standing or sitting. 
+The true power of SOD is in designing behaviours: algorithms. Let’s consider designing the methods in SOD, having ensured that each Subject (Room and Surface) has exactly one behaviour. In every room Person can enter and as well leave the room. Let’s capture this by IN/OUT flag. Since we are working on sitting room let’s say person enters the room to sit. If the seats are occupied, person stands. Therefore, person in the room can either be standing or sitting. 
 Let’s explore accommodates method. Person enters the room. Their entrance gets registered. Person sits on sofa. Now the sofa is occupied. 
 
 `Room.accommodates(Person, IN/OUT)`
